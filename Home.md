@@ -1,4 +1,6 @@
-#Welcome to the HSKA_MagicMirror wiki!
+#Welcome to the HSKA_MagicMirror Wiki!
+
+Hier eine kurze Übersicht über die Use Cases, die wir umsetzen wollen, und die Einteilung + Zuordnung der Themengebiete
 
 ## Use Case Overview:
 
@@ -11,7 +13,7 @@
 + Erkennung von Zahnputzbewegungen
 + Erkennung von Sportübungen wie: Kniebeugen o.ä. (+ Zählen der Ausführungen)
 
-## Rollenaufteilung
+## Rollenaufteilung:
 
 + Gestensteuerung: Kim
 + Sprachsteuerung: Kevin und Robin
